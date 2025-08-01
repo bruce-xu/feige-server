@@ -7,7 +7,7 @@ const os = require('os');
 const router = express.Router();
 
 function getServerIP() {
-  return '192.168.199.113';
+  // return '192.168.199.113';
   // TODO: 实际部署时，需要根据服务器环境动态获取IP
   const interfaces = os.networkInterfaces();
   for (const name of Object.keys(interfaces)) {
